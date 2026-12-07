@@ -4,6 +4,15 @@ A TypeScript implementation of Bitcoin's core ideas, plus a live, interactive si
 that shows what's happening: miners racing on real proof of work, transactions flowing
 through the mempool, forks, reorgs, difficulty adjustment and halvings.
 
+![Simulator dashboard: network controls, miners, block chain, charts, mempool, wallet and event log](0.png)
+*The dashboard: miners racing on the next block, the chain, the mempool and your wallet.*
+
+![Transaction inspector showing inputs, outputs, fee rate and a verified signature](1.png)
+*Transaction inspector: inputs and outputs, fee rate, and signature verification.*
+
+![Block inspector showing the header, its hash against the target, and the Merkle tree](2.png)
+*Block inspector: the header hashed against the target, and the Merkle tree of its transactions.*
+
 ```bash
 npm install
 npm run dev      # web simulator at http://localhost:5173
